@@ -8,10 +8,10 @@
  */
 
 const CONFIG = {
-  ADMIN_KEY: "darkaura777x",
-  GITHUB_TOKEN: "TOKEN_ENTER_HERE",
-  GITHUB_OWNER: "hrrusher808-code",
-  GITHUB_REPO: "NAMEREPO",
+  ADMIN_KEY: "SIDDIQ2904",
+  GITHUB_TOKEN: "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",
+  GITHUB_OWNER: "bux40",
+  GITHUB_REPO: "ZYNKO-OWNER",
   GITHUB_PATH: "zerox.json",
 };
 
@@ -123,7 +123,7 @@ function formatExpiryDisplay(expiresIso, durationHours) {
   return `${remaining} (Exp: ${dateFormatted})`;
 }
 
-const APP_SECRET_SALT = "ZEROX_EPHEMERAL_KEY_#2026";
+const APP_SECRET_SALT = "ZYNKO_MAX_7F9C2A81D4E6B3F0A5C8E1D7924B6F03_XQ";
 
 const DEFAULT_NECK_CHEST_OFFSETS = [
   {
