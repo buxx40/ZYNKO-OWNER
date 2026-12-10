@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>ZEROX PANEL | VIP Gateway</title>
+    <title>ZYNKO PANEL | VIP Gateway</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
     <style>
         :root {
-            --primary: #E50914;
-            --primary-glow: rgba(229, 9, 20, 0.45);
-            --bg-dark: #07090e;
+            --primary: #a855f7;
+            --primary-glow: rgba(168, 85, 247, 0.55);
+            --bg-dark: #090414;
         }
 
         * {
@@ -20,7 +20,7 @@
         }
 
         body {
-            background-color: var(--bg-dark);
+            background: radial-gradient(circle at 50% 10%, rgba(168, 85, 247, 0.24), transparent 55%), radial-gradient(circle at 85% 90%, rgba(255, 255, 255, 0.10), transparent 45%), #090414;
             font-family: 'Inter', sans-serif;
             color: white;
             min-height: 100vh;
@@ -36,17 +36,17 @@
 
         /* Glassmorphism Card */
         .glass-card {
-            background: rgba(255, 255, 255, 0.02);
+            background: rgba(255, 255, 255, 0.07);
             backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(233, 213, 255, 0.28);
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
             border-radius: 28px;
             transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .glass-card:hover {
-            border: 1px solid rgba(229, 9, 20, 0.3);
-            box-shadow: 0 0 40px rgba(229, 9, 20, 0.15);
+            border: 1px solid rgba(216, 180, 254, 0.5);
+            box-shadow: 0 0 40px rgba(168, 85, 247, 0.28);
         }
 
         /* Custom Input Styling */
@@ -66,14 +66,14 @@
 
         /* Button Effects */
         .btn-primary {
-            background: linear-gradient(45deg, #E50914, #ff1744);
-            box-shadow: 0 4px 15px rgba(229, 9, 20, 0.3);
+            background: linear-gradient(135deg, #ffffff 0%, #f3e8ff 28%, #9333ea 76%, #6b21a8 100%); color: #140529;
+            box-shadow: 0 4px 15px rgba(216, 180, 254, 0.5);
             transition: all 0.3s ease;
         }
 
         .btn-primary:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(229, 9, 20, 0.5);
+            box-shadow: 0 8px 25px rgba(168, 85, 247, 0.65);
             filter: brightness(1.1);
         }
 
@@ -103,7 +103,7 @@
 
         @keyframes pulse {
             0%, 100% { filter: drop-shadow(0 0 15px var(--primary-glow)); transform: scale(1); }
-            50% { filter: drop-shadow(0 0 25px rgba(229, 9, 20, 0.6)); transform: scale(1.02); }
+            50% { filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.5)); transform: scale(1.02); }
         }
 
         /* Modal & Error Animations */
@@ -138,13 +138,13 @@
     <!-- ========================================================================= -->
     <!-- INSTANT SECURITY GATEWAY LOADER (Prevents accidental clicks on login) -->
     <!-- ========================================================================= -->
-    <div id="gateway-loader" class="fixed inset-0 bg-[#0a0a0c] flex flex-col items-center justify-center z-40 transition-opacity duration-300">
+    <div id="gateway-loader" class="fixed inset-0 bg-[#090414] flex flex-col items-center justify-center z-40 transition-opacity duration-300">
         <div class="relative w-16 h-16 flex items-center justify-center mb-4">
-            <div class="absolute inset-0 rounded-full border-2 border-[#E50914]/20 animate-ping"></div>
-            <div class="w-12 h-12 rounded-full border-2 border-t-[#E50914] border-r-transparent border-b-[#E50914]/40 border-l-transparent animate-spin"></div>
-            <div class="w-2.5 h-2.5 rounded-full bg-[#E50914] shadow-[0_0_12px_rgba(255,0,124,0.8)]"></div>
+            <div class="absolute inset-0 rounded-full border-2 border-[#c084fc]/20 animate-ping"></div>
+            <div class="w-12 h-12 rounded-full border-2 border-t-[#c084fc] border-r-transparent border-b-[#c084fc]/40 border-l-transparent animate-spin"></div>
+            <div class="w-2.5 h-2.5 rounded-full bg-[#c084fc] shadow-[0_0_12px_rgba(255,0,124,0.8)]"></div>
         </div>
-        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E50914]/10 border border-[#E50914]/40 text-[10px] font-mono text-[#ff1744] font-bold uppercase tracking-widest animate-pulse">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#c084fc]/10 border border-[#c084fc]/40 text-[10px] font-mono text-[#ffffff] font-bold uppercase tracking-widest animate-pulse">
             VERIFYING SECURITY GATEWAY
         </div>
     </div>
@@ -156,12 +156,12 @@
         <!-- Logo/Header -->
         <div class="text-center mb-6">
             <div class="flex justify-center mb-4">
-                <div class="w-20 h-20 bg-gradient-to-tr from-[#E50914] to-[#ff1744] rounded-2xl flex items-center justify-center shadow-2xl logo-glow">
+                <div class="w-20 h-20 bg-gradient-to-tr from-[#c084fc] to-[#ffffff] rounded-2xl flex items-center justify-center shadow-2xl logo-glow">
                     <i class="fas fa-shield-halved text-4xl text-white"></i>
                 </div>
             </div>
             <h1 class="orbitron text-4xl sm:text-5xl font-black tracking-tighter text-white mb-1">
-                ZEROX<span class="text-[#E50914]"> PANEL</span>
+                <span class="text-white drop-shadow-[0_0_14px_rgba(255,255,255,0.45)]">ZYNKO</span><span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-300 via-fuchsia-200 to-white"> PANEL</span>
             </h1>
             <p class="text-gray-400 font-light tracking-widest uppercase text-[10px]">Premium Execution Environment</p>
         </div>
@@ -170,8 +170,8 @@
         <div id="glass-card-box" class="glass-card p-6 sm:p-8 md:p-10 relative overflow-hidden">
             <div class="absolute top-0 right-0 p-6">
                 <span class="flex h-3 w-3">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E50914] opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-3 w-3 bg-[#E50914]"></span>
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#c084fc] opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-[#c084fc]"></span>
                 </span>
             </div>
 
@@ -188,10 +188,10 @@
                         <input type="password" id="app-key-input" required placeholder="Enter License Key..." autocomplete="off"
                             class="key-input w-full pl-12 pr-20 py-4 rounded-xl text-base sm:text-lg font-mono placeholder:text-gray-600">
                         <div class="absolute right-3 top-1/2 -translate-y-1/2 flex items-center gap-2">
-                            <button type="button" onclick="pasteKeyFromClipboard()" title="Paste Key" class="text-xs text-gray-400 hover:text-[#E50914] transition-colors px-1.5 py-1 rounded">
+                            <button type="button" onclick="pasteKeyFromClipboard()" title="Paste Key" class="text-xs text-gray-400 hover:text-[#c084fc] transition-colors px-1.5 py-1 rounded">
                                 <i class="fas fa-paste"></i>
                             </button>
-                            <button type="button" onclick="togglePasswordVisibility()" title="Show/Hide Key" class="text-xs text-gray-400 hover:text-[#E50914] transition-colors px-1.5 py-1 rounded">
+                            <button type="button" onclick="togglePasswordVisibility()" title="Show/Hide Key" class="text-xs text-gray-400 hover:text-[#c084fc] transition-colors px-1.5 py-1 rounded">
                                 <i id="pass-eye-icon" class="fas fa-eye"></i>
                             </button>
                         </div>
@@ -199,10 +199,10 @@
 
                     <div class="flex items-center justify-between mt-3 px-1 text-[11px] text-gray-500 font-mono">
                         <label class="flex items-center gap-2 cursor-pointer hover:text-gray-300 transition-colors">
-                            <input type="checkbox" id="chk-remember-key" checked class="w-3.5 h-3.5 rounded accent-[#E50914] bg-black/40 border-white/10">
+                            <input type="checkbox" id="chk-remember-key" checked class="w-3.5 h-3.5 rounded accent-[#c084fc] bg-black/40 border-white/10">
                             <span>Remember Key</span>
                         </label>
-                        <span class="truncate max-w-[160px]">HWID: <span id="app-hwid-badge" class="text-[#ff1744]">Loading...</span></span>
+                        <span class="truncate max-w-[160px]">HWID: <span id="app-hwid-badge" class="text-[#ffffff]">Loading...</span></span>
                     </div>
                 </div>
 
@@ -227,12 +227,12 @@
             <!-- Footer Links -->
             <div class="mt-10 pt-8 border-t border-white/5 flex justify-between items-center text-gray-500 text-sm">
                 <div class="flex space-x-5">
-                    <a href="#" onclick="openSocialLink('https://telegram.dog/darkauramodz'); return false;" class="hover:text-[#E50914] transition-colors" aria-label="Discord"><i class="fab fa-discord text-lg"></i></a>
-                    <a href="https://telegram.dog/darkauramodz" onclick="openSocialLink('https://telegram.dog/darkauramodz'); return false;" class="hover:text-[#E50914] transition-colors" aria-label="Telegram"><i class="fab fa-telegram text-lg"></i></a>
-                    <a href="#" onclick="return false;" class="hover:text-[#E50914] transition-colors" aria-label="YouTube"><i class="fab fa-youtube text-lg"></i></a>
+                    <a href="#" onclick="openSocialLink('https://telegram.dog/darkauramodz'); return false;" class="hover:text-[#c084fc] transition-colors" aria-label="Discord"><i class="fab fa-discord text-lg"></i></a>
+                    <a href="https://telegram.dog/darkauramodz" onclick="openSocialLink('https://telegram.dog/darkauramodz'); return false;" class="hover:text-[#c084fc] transition-colors" aria-label="Telegram"><i class="fab fa-telegram text-lg"></i></a>
+                    <a href="#" onclick="return false;" class="hover:text-[#c084fc] transition-colors" aria-label="YouTube"><i class="fab fa-youtube text-lg"></i></a>
                 </div>
                 <div class="text-[10px] uppercase tracking-widest">
-                    <span class="text-gray-600">Server:</span> <span class="text-[#E50914] font-bold">Encrypted</span>
+                    <span class="text-gray-600">Server:</span> <span class="text-[#c084fc] font-bold">Encrypted</span>
                 </div>
             </div>
         </div>
@@ -241,7 +241,7 @@
         <div class="mt-6 text-center">
             <p class="text-gray-500 text-xs">
                 Authentication secured by 
-                <span class="text-white font-semibold">ZEROX PANEL Cloud</span>
+                <span class="text-white font-semibold">ZYNKO PANEL Cloud</span>
             </p>
         </div>
     </div>
@@ -299,30 +299,30 @@
     <!-- 100% ONLINE WEB DIALOG 2: UPDATE REQUIRED MODAL -->
     <!-- ========================================================================= -->
     <div id="modal-web-update" class="fixed inset-0 bg-black/95 backdrop-blur-md flex items-center justify-center p-4 z-50 hidden opacity-0 transition-opacity duration-300">
-        <div class="w-full max-w-[340px] bg-[#111115] border border-[#E50914]/60 rounded-2xl p-5 neon-border-pink text-center transform scale-95 transition-transform duration-300" id="update-box">
-            <div class="w-14 h-14 mx-auto rounded-2xl bg-[#E50914]/20 border border-[#E50914]/60 flex items-center justify-center text-[#E50914] text-2xl mb-3 shadow-[0_0_25px_rgba(255,0,124,0.4)]">
-                <i class="fas fa-cloud-arrow-down text-[#ff1744] animate-bounce"></i>
+        <div class="w-full max-w-[340px] bg-[#111115] border border-[#c084fc]/60 rounded-2xl p-5 neon-border-pink text-center transform scale-95 transition-transform duration-300" id="update-box">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-[#c084fc]/20 border border-[#c084fc]/60 flex items-center justify-center text-[#c084fc] text-2xl mb-3 shadow-[0_0_25px_rgba(255,0,124,0.4)]">
+                <i class="fas fa-cloud-arrow-down text-[#ffffff] animate-bounce"></i>
             </div>
 
-            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#E50914]/15 border border-[#E50914]/40 text-[9px] font-mono text-[#ff1744] font-bold uppercase tracking-wider mb-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#E50914] animate-ping"></span>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#c084fc]/15 border border-[#c084fc]/40 text-[9px] font-mono text-[#ffffff] font-bold uppercase tracking-wider mb-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#c084fc] animate-ping"></span>
                 <span id="web-update-badge">MANDATORY v1.0</span>
             </div>
 
-            <h2 class="orbitron text-base font-black text-[#ff1744] tracking-wide uppercase">
+            <h2 class="orbitron text-base font-black text-[#ffffff] tracking-wide uppercase">
                 UPDATE REQUIRED
             </h2>
             <p class="text-[10px] text-gray-400 font-mono mt-0.5 uppercase tracking-widest">New Security Engine Released</p>
 
-            <div class="bg-black/60 border border-[#E50914]/30 rounded-xl p-3 my-3 text-left">
-                <p class="text-[9px] text-[#ff1744] uppercase font-bold font-mono tracking-wider mb-1">Update Instructions</p>
+            <div class="bg-black/60 border border-[#c084fc]/30 rounded-xl p-3 my-3 text-left">
+                <p class="text-[9px] text-[#ffffff] uppercase font-bold font-mono tracking-wider mb-1">Update Instructions</p>
                 <p id="web-update-msg" class="text-xs text-gray-200 font-mono leading-relaxed">
-                    App version outdated! Please update to ZEROX PANEL v1.0 to continue.
+                    App version outdated! Please update to ZYNKO PANEL v1.0 to continue.
                 </p>
             </div>
 
-            <div class="bg-black/50 border border-[#E50914]/20 rounded-xl p-2.5 mb-3 text-left">
-                <p class="text-[9px] text-[#ff1744] font-mono uppercase font-bold tracking-wider mb-1">Server Download Link:</p>
+            <div class="bg-black/50 border border-[#c084fc]/20 rounded-xl p-2.5 mb-3 text-left">
+                <p class="text-[9px] text-[#ffffff] font-mono uppercase font-bold tracking-wider mb-1">Server Download Link:</p>
                 <div id="web-update-link-display" class="text-[11px] text-pink-300 font-mono break-all select-all font-semibold"></div>
             </div>
 
@@ -332,7 +332,7 @@
                     <span id="btn-update-action-text">DOWNLOAD UPDATE NOW</span>
                 </button>
 
-                <button type="button" onclick="copyUpdateLinkToClipboard()" class="w-full py-2 bg-black/60 hover:bg-white/5 text-[#ff1744] hover:text-pink-300 border border-[#E50914]/30 font-mono text-[11px] rounded-xl transition-all flex items-center justify-center gap-1.5">
+                <button type="button" onclick="copyUpdateLinkToClipboard()" class="w-full py-2 bg-black/60 hover:bg-white/5 text-[#ffffff] hover:text-pink-300 border border-[#c084fc]/30 font-mono text-[11px] rounded-xl transition-all flex items-center justify-center gap-1.5">
                     <i class="fas fa-copy text-xs"></i>
                     <span id="btn-copy-update-text">COPY TELEGRAM LINK</span>
                 </button>
@@ -365,7 +365,7 @@
                 </div>
                 <div class="flex justify-between items-center text-gray-400 pb-1 border-b border-white/5">
                     <span>Sold By / Distributor:</span>
-                    <span id="pop-seller" class="text-[#ff1744] font-bold">ZEROX PANEL</span>
+                    <span id="pop-seller" class="text-[#ffffff] font-bold">ZYNKO PANEL</span>
                 </div>
                 <div class="flex justify-between items-center text-gray-400 pb-1 border-b border-white/5">
                     <span>Expires:</span>
@@ -384,9 +384,9 @@
                 </div>
             </div>
 
-            <div id="pop-motd-container" class="bg-[#E50914]/10 border border-[#E50914]/30 p-2.5 rounded-xl text-left mb-4">
-                <p class="text-[10px] text-[#ff1744] font-bold uppercase tracking-wider mb-0.5">Server Notice</p>
-                <p id="pop-motd-text" class="text-[11px] text-gray-300 font-mono">Welcome to ZEROX PANEL VIP!</p>
+            <div id="pop-motd-container" class="bg-[#c084fc]/10 border border-[#c084fc]/30 p-2.5 rounded-xl text-left mb-4">
+                <p class="text-[10px] text-[#ffffff] font-bold uppercase tracking-wider mb-0.5">Server Notice</p>
+                <p id="pop-motd-text" class="text-[11px] text-gray-300 font-mono">Welcome to ZYNKO PANEL VIP!</p>
             </div>
 
             <button onclick="launchAppMod()" class="w-full py-3 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-black orbitron font-extrabold text-xs rounded-xl shadow-[0_0_20px_rgba(16,185,129,0.4)] transition-all cursor-pointer">
@@ -557,7 +557,7 @@
 
             isSecurityLockActive = false;
 
-            document.body.innerHTML = '<div style="position:fixed;inset:0;background:#0a0a0c;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:monospace;user-select:none;z-index:99999;"><div style="width:56px;height:56px;border-radius:16px;background:rgba(255,0,124,0.15);border:1px solid rgba(255,0,124,0.4);display:flex;align-items:center;justify-content:center;color:#E50914;font-size:24px;margin-bottom:16px;">✕</div><h2 style="font-size:15px;font-weight:800;color:#f1f5f9;letter-spacing:1px;text-transform:uppercase;margin:0 0 6px 0;">APPLICATION CLOSED</h2><p style="font-size:11px;color:#64748b;margin:0 0 20px 0;">Please press your phone Back button or swipe up to exit.</p><div style="padding:6px 14px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;font-size:10px;color:#94a3b8;">v1.0 Update Required</div></div>';
+            document.body.innerHTML = '<div style="position:fixed;inset:0;background:#090414;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:monospace;user-select:none;z-index:99999;"><div style="width:56px;height:56px;border-radius:16px;background:rgba(255,0,124,0.15);border:1px solid rgba(255,0,124,0.4);display:flex;align-items:center;justify-content:center;color:#c084fc;font-size:24px;margin-bottom:16px;">✕</div><h2 style="font-size:15px;font-weight:800;color:#f1f5f9;letter-spacing:1px;text-transform:uppercase;margin:0 0 6px 0;">APPLICATION CLOSED</h2><p style="font-size:11px;color:#64748b;margin:0 0 20px 0;">Please press your phone Back button or swipe up to exit.</p><div style="padding:6px 14px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;font-size:10px;color:#94a3b8;">v1.0 Update Required</div></div>';
         }
 
         // Tamper-Proof Watchdog
@@ -613,7 +613,7 @@
             if (downloadLink) activeUpdateUrl = downloadLink;
             const msgEl = document.getElementById('web-update-msg');
             if (msgEl) {
-                msgEl.innerText = message || `App version outdated! Please update to ZEROX PANEL v${requiredVersion || '1.0'} to continue.`;
+                msgEl.innerText = message || `App version outdated! Please update to ZYNKO PANEL v${requiredVersion || '1.0'} to continue.`;
             }
             const linkDisp = document.getElementById('web-update-link-display');
             if (linkDisp) {
@@ -837,7 +837,7 @@
             if (popupTimerInterval) clearInterval(popupTimerInterval);
 
             document.getElementById('pop-tier').innerText = data.tier || "VIP Lifetime";
-            document.getElementById('pop-seller').innerText = data.seller || "ZEROX PANEL";
+            document.getElementById('pop-seller').innerText = data.seller || "ZYNKO PANEL";
 
             const expElem = document.getElementById('pop-expiry');
             if (data.expires_at && data.expires !== "Never" && !data.expires?.includes("Permanent")) {
@@ -896,7 +896,7 @@
             const key = (verifiedSession && verifiedSession.key) ? verifiedSession.key : "";
             const tier = (verifiedSession && verifiedSession.tier) ? verifiedSession.tier : "";
             const expires = (verifiedSession && verifiedSession.expires) ? verifiedSession.expires : "";
-            const seller = (verifiedSession && verifiedSession.seller) ? verifiedSession.seller : "ZEROX PANEL";
+            const seller = (verifiedSession && verifiedSession.seller) ? verifiedSession.seller : "ZYNKO PANEL";
             const sessionSalt = (verifiedSession && verifiedSession.session_salt) ? verifiedSession.session_salt : "";
 
             if (window.Android) {

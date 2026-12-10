@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ZEROX PANEL - VIP CONTROL CENTER</title>
+  <title>ZYNKO PANEL - VIP CONTROL CENTER</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Orbitron & Inter -->
@@ -11,7 +11,7 @@
   <style>
     body {
       font-family: 'Inter', sans-serif;
-      background: radial-gradient(circle at 10% 10%, #0d1527 0%, #07090e 55%, #040508 100%);
+      background: radial-gradient(circle at 15% 10%, #1d0d3b 0%, #0b0518 52%, #05020c 100%);
       color: #f1f5f9;
       overflow-x: hidden;
       min-height: 100vh;
@@ -20,11 +20,11 @@
     
     /* Cyber Card & Modern Glassmorphism */
     .cyber-card {
-      background: linear-gradient(135deg, rgba(15, 23, 42, 0.72) 0%, rgba(9, 13, 23, 0.88) 100%);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(28, 12, 60, 0.78) 42%, rgba(12, 5, 28, 0.92) 100%);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(229, 9, 20, 0.2);
-      box-shadow: 0 10px 35px -5px rgba(0, 0, 0, 0.65), 0 0 1px 1px rgba(229, 9, 20, 0.15);
+      border: 1px solid rgba(216, 180, 254, 0.34);
+      box-shadow: 0 10px 35px -5px rgba(0, 0, 0, 0.65), 0 0 1px 1px rgba(168, 85, 247, 0.24);
       position: relative;
     }
     .cyber-card::before {
@@ -34,11 +34,11 @@
       left: 10%;
       right: 10%;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(229, 9, 20, 0.4), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
     }
     .cyber-card:hover {
-      border-color: rgba(229, 9, 20, 0.35);
-      box-shadow: 0 12px 40px -5px rgba(229, 9, 20, 0.15), 0 0 1px 1px rgba(229, 9, 20, 0.25);
+      border-color: rgba(233, 213, 255, 0.55);
+      box-shadow: 0 12px 40px -5px rgba(168, 85, 247, 0.24), 0 0 1px 1px rgba(168, 85, 247, 0.35);
     }
 
     /* Modern Action Button Effects */
@@ -54,17 +54,17 @@
 
     /* Glow utilities */
     .glow-cyan-btn {
-      box-shadow: 0 0 25px rgba(229, 9, 20, 0.35);
+      box-shadow: 0 0 25px rgba(233, 213, 255, 0.55);
       transition: all 0.25s ease;
     }
     .glow-cyan-btn:hover {
-      box-shadow: 0 0 40px rgba(255, 23, 68, 0.7);
+      box-shadow: 0 0 40px rgba(255, 255, 255, 0.55);
       transform: translateY(-1.5px);
     }
 
     .nav-btn-active {
-      background: linear-gradient(90deg, rgba(229, 9, 20, 0.2) 0%, rgba(59, 130, 246, 0.05) 100%);
-      border-left: 3px solid #ff1744;
+      background: linear-gradient(90deg, rgba(216, 180, 254, 0.34) 0%, rgba(59, 130, 246, 0.05) 100%);
+      border-left: 3px solid #c084fc;
       color: #ff4d6d;
       box-shadow: inset 4px 0 12px -2px rgba(229, 9, 20, 0.3);
     }
@@ -75,36 +75,36 @@
       border-bottom: 1px solid rgba(30, 41, 59, 0.6);
     }
     .table-cyber-row:hover {
-      background: linear-gradient(90deg, rgba(229, 9, 20, 0.1) 0%, rgba(30, 41, 59, 0.35) 50%, rgba(6, 182, 212, 0.04) 100%);
+      background: linear-gradient(90deg, rgba(168, 85, 247, 0.16) 0%, rgba(30, 41, 59, 0.35) 50%, rgba(6, 182, 212, 0.04) 100%);
     }
 
     ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: #07090e; }
+    ::-webkit-scrollbar-track { background: #090414; }
     ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 6px; }
-    ::-webkit-scrollbar-thumb:hover { background: #ff1744; }
+    ::-webkit-scrollbar-thumb:hover { background: #c084fc; }
   </style>
 </head>
-<body class="min-h-screen flex flex-col md:flex-row bg-[#07090e] text-slate-200">
+<body class="min-h-screen flex flex-col md:flex-row bg-[#090414] text-slate-200">
 
   <!-- Ambient Glow Effects -->
-  <div class="fixed top-0 left-1/4 w-[500px] h-[500px] bg-red-600/5 rounded-full blur-[120px] pointer-events-none"></div>
-  <div class="fixed bottom-0 right-1/4 w-[600px] h-[600px] bg-rose-600/5 rounded-full blur-[140px] pointer-events-none"></div>
+  <div class="fixed top-0 left-1/4 w-[500px] h-[500px] bg-purple-500/15 rounded-full blur-[120px] pointer-events-none"></div>
+  <div class="fixed bottom-0 right-1/4 w-[600px] h-[600px] bg-white/10 rounded-full blur-[140px] pointer-events-none"></div>
 
   <!-- ========================================================================= -->
   <!-- SIDEBAR NAVIGATION -->
   <!-- ========================================================================= -->
-  <aside class="w-full md:w-64 bg-[#0a0d14]/95 border-b md:border-b-0 md:border-r border-slate-800/80 flex flex-col justify-between z-30 shrink-0">
+  <aside class="w-full md:w-64 bg-[#0e0620]/95 border-b md:border-b-0 md:border-r border-slate-800/80 flex flex-col justify-between z-30 shrink-0">
     
     <div>
       <!-- Brand Logo / Header -->
       <div class="p-5 border-b border-slate-800/80 flex items-center justify-between">
         <div class="flex items-center gap-3">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-red-600 to-rose-600 flex items-center justify-center text-white font-black font-orbitron text-base shadow-[0_0_15px_rgba(229,9,20,0.5)]">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-white to-purple-600 flex items-center justify-center text-white font-black font-orbitron text-base shadow-[0_0_15px_rgba(229,9,20,0.5)]">
             Z
           </div>
           <div>
-            <h1 class="font-orbitron font-extrabold text-sm tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-rose-400">
-              ZEROX PANEL VIP
+            <h1 class="font-orbitron font-extrabold text-sm tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-purple-300 to-white">
+              ZYNKO PANEL VIP
             </h1>
             <p class="text-[10px] text-slate-500 font-mono tracking-widest uppercase">Admin Nexus 2.0</p>
           </div>
@@ -117,44 +117,44 @@
       <!-- Navigation Links -->
       <nav class="p-3 space-y-1 text-xs font-medium">
         
-        <button onclick="switchTab('overview')" id="tab-btn-overview" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-400 hover:text-red-400 hover:bg-slate-900/60 transition-all nav-btn-active">
+        <button onclick="switchTab('overview')" id="tab-btn-overview" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-400 hover:text-purple-200 hover:bg-slate-900/60 transition-all nav-btn-active">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
           <span>Dashboard Overview</span>
         </button>
 
-        <button onclick="switchTab('create-key')" id="tab-btn-create-key" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-400 hover:text-red-400 hover:bg-slate-900/60 transition-all">
+        <button onclick="switchTab('create-key')" id="tab-btn-create-key" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-400 hover:text-purple-200 hover:bg-slate-900/60 transition-all">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
           <span>Generate New Keys</span>
         </button>
 
-        <button onclick="switchTab('bulk-keys')" id="tab-btn-bulk-keys" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-400 hover:text-red-400 hover:bg-slate-900/60 transition-all">
+        <button onclick="switchTab('bulk-keys')" id="tab-btn-bulk-keys" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-400 hover:text-purple-200 hover:bg-slate-900/60 transition-all">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
           <span>Bulk Key Generator</span>
-          <span class="ml-auto bg-red-950/80 border border-red-500/30 text-[9px] px-1.5 py-0.5 rounded font-mono text-red-300">BULK</span>
+          <span class="ml-auto bg-purple-950/85 border border-purple-300/35 text-[9px] px-1.5 py-0.5 rounded font-mono text-white">BULK</span>
         </button>
 
-        <button onclick="switchTab('manage-keys')" id="tab-btn-manage-keys" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-400 hover:text-red-400 hover:bg-slate-900/60 transition-all">
+        <button onclick="switchTab('manage-keys')" id="tab-btn-manage-keys" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-400 hover:text-purple-200 hover:bg-slate-900/60 transition-all">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"/></svg>
           <span>Manage All Keys</span>
-          <span id="sidebar-keys-count" class="ml-auto bg-slate-800 text-[10px] px-1.5 py-0.2 rounded font-mono text-red-400">0</span>
+          <span id="sidebar-keys-count" class="ml-auto bg-slate-800 text-[10px] px-1.5 py-0.2 rounded font-mono text-purple-200">0</span>
         </button>
 
         <!-- Owner Only Section -->
         <div id="sidebar-owner-section" class="pt-3 mt-3 border-t border-slate-800/60">
           <div class="px-3 pb-1 text-[10px] uppercase tracking-wider text-slate-500 font-bold">Reseller Control</div>
           
-          <button onclick="switchTab('add-reseller')" id="tab-btn-add-reseller" class="w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-red-400 hover:bg-slate-900/60 transition-all">
+          <button onclick="switchTab('add-reseller')" id="tab-btn-add-reseller" class="w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-purple-200 hover:bg-slate-900/60 transition-all">
             <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>
             <span>Add Reseller</span>
           </button>
 
-          <button onclick="switchTab('manage-resellers')" id="tab-btn-manage-resellers" class="w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-red-400 hover:bg-slate-900/60 transition-all">
+          <button onclick="switchTab('manage-resellers')" id="tab-btn-manage-resellers" class="w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-purple-200 hover:bg-slate-900/60 transition-all">
             <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
             <span>Manage Resellers</span>
           </button>
 
           <div class="px-3 pt-3 pb-1 text-[10px] uppercase tracking-wider text-slate-500 font-bold">System</div>
-          <button onclick="switchTab('server-settings')" id="tab-btn-server-settings" class="w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-red-400 hover:bg-slate-900/60 transition-all">
+          <button onclick="switchTab('server-settings')" id="tab-btn-server-settings" class="w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-purple-200 hover:bg-slate-900/60 transition-all">
             <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
             <span>Server &amp; App Config</span>
           </button>
@@ -167,16 +167,16 @@
     <div class="p-4 border-t border-slate-800/80 bg-gradient-to-b from-slate-950/40 to-slate-950/80">
       <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-700/60 shadow-inner mb-3">
         <div class="flex items-center gap-2.5 overflow-hidden">
-          <div class="w-8 h-8 rounded-lg bg-red-950/80 border border-red-500/40 flex items-center justify-center text-xs shadow-[0_0_10px_rgba(6,182,212,0.2)] shrink-0">
-            <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+          <div class="w-8 h-8 rounded-lg bg-purple-950/85 border border-purple-300/45 flex items-center justify-center text-xs shadow-[0_0_10px_rgba(6,182,212,0.2)] shrink-0">
+            <svg class="w-4 h-4 text-purple-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
           </div>
           <div class="truncate">
             <p id="footer-user-role" class="text-xs font-bold text-slate-100 font-orbitron truncate">Owner Master</p>
-            <p id="footer-user-key" class="text-[10px] text-red-400 font-mono truncate tracking-wider">Active Session</p>
+            <p id="footer-user-key" class="text-[10px] text-purple-200 font-mono truncate tracking-wider">Active Session</p>
           </div>
         </div>
       </div>
-      <button onclick="handleLogout()" class="btn-action-glow w-full py-2.5 bg-gradient-to-r from-red-950/60 to-rose-950/60 hover:from-red-900/90 hover:to-rose-900/90 text-red-300 hover:text-white text-xs font-mono font-bold rounded-xl border border-red-500/30 hover:border-red-500/60 transition-all flex items-center justify-center gap-2 shadow-sm">
+      <button onclick="handleLogout()" class="btn-action-glow w-full py-2.5 bg-gradient-to-r from-purple-950/75 to-indigo-950/75 hover:from-purple-800/90 hover:to-purple-700/90 text-white hover:text-white text-xs font-mono font-bold rounded-xl border border-purple-300/35 hover:border-white/60 transition-all flex items-center justify-center gap-2 shadow-sm">
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
         <span>Logout Session</span>
       </button>
@@ -190,7 +190,7 @@
   <main class="flex-1 flex flex-col min-w-0 overflow-y-auto">
 
     <!-- Top Action Bar -->
-    <header class="h-16 border-b border-slate-800/80 px-6 flex items-center justify-between bg-[#0a0d14]/60 backdrop-blur-md sticky top-0 z-20">
+    <header class="h-16 border-b border-slate-800/80 px-6 flex items-center justify-between bg-[#0e0620]/60 backdrop-blur-md sticky top-0 z-20">
       <div class="flex items-center gap-3">
         <h2 id="page-title" class="font-orbitron font-bold text-base sm:text-lg text-slate-100">
           Dashboard Overview
@@ -201,7 +201,7 @@
       </div>
 
       <div class="flex items-center gap-3">
-        <button onclick="refreshData()" class="px-3 py-1.5 text-xs bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-red-500/40 text-red-400 rounded-lg transition-all flex items-center gap-1.5 font-mono">
+        <button onclick="refreshData()" class="px-3 py-1.5 text-xs bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-purple-300/45 text-purple-200 rounded-lg transition-all flex items-center gap-1.5 font-mono">
           <svg id="refresh-spinner" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
           <span>Sync Database</span>
         </button>
@@ -209,25 +209,25 @@
     </header>
 
     <!-- ========================================================================= -->
-    <!-- CINEMATIC HERO BANNER (ZEROX BY DARK AURA) -->
+    <!-- CINEMATIC HERO BANNER (ZYNKO PANEL) -->
     <!-- ========================================================================= -->
     <div class="px-4 sm:px-8 pt-6">
-      <div class="relative w-full h-40 sm:h-48 md:h-56 rounded-2xl overflow-hidden border border-red-500/30 shadow-[0_0_35px_rgba(239,68,68,0.25)] bg-gradient-to-r from-[#0d0f17] via-[#12080a] to-[#1a0507] group flex items-center">
+      <div class="relative w-full h-40 sm:h-48 md:h-56 rounded-2xl overflow-hidden border border-purple-300/35 shadow-[0_0_35px_rgba(168,85,247,0.38)] bg-gradient-to-r from-[#1b0c38] via-[#2b1058] to-[#130629] group flex items-center">
         
         <!-- Subtle Ambient Red / Crimson Glow Elements -->
-        <div class="absolute -right-10 -top-10 w-72 h-72 bg-red-600/15 rounded-full blur-[80px] pointer-events-none"></div>
-        <div class="absolute -left-10 -bottom-10 w-72 h-72 bg-rose-600/10 rounded-full blur-[80px] pointer-events-none"></div>
-        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-red-950/20 via-transparent to-transparent pointer-events-none"></div>
+        <div class="absolute -right-10 -top-10 w-72 h-72 bg-purple-500/20 rounded-full blur-[80px] pointer-events-none"></div>
+        <div class="absolute -left-10 -bottom-10 w-72 h-72 bg-white/10 rounded-full blur-[80px] pointer-events-none"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-purple-900/35 via-transparent to-transparent pointer-events-none"></div>
 
-        <!-- Red & White "ZEROX BY DARK AURA" Title Overlay -->
+        <!-- Red & White "ZYNKO PANEL" Title Overlay -->
         <div class="relative z-10 px-6 sm:px-10 py-6 select-none">
           <div class="flex items-center gap-2 mb-2">
-            <span class="w-2.5 h-2.5 rounded-full bg-red-500 animate-ping"></span>
-            <span class="text-[10px] font-mono font-bold tracking-widest uppercase text-red-400 bg-red-950/80 px-2.5 py-0.5 rounded border border-red-500/40">VIP COMMAND HUD</span>
+            <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span>
+            <span class="text-[10px] font-mono font-bold tracking-widest uppercase text-purple-200 bg-purple-950/85 px-2.5 py-0.5 rounded border border-purple-300/45">VIP COMMAND HUD</span>
           </div>
           <h1 class="font-orbitron text-2xl sm:text-4xl md:text-5xl font-black tracking-wider uppercase drop-shadow-[0_4px_20px_rgba(0,0,0,0.9)]">
-            <span class="text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.4)]">ZEROX</span>
-            <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-600 drop-shadow-[0_0_20px_rgba(239,68,68,0.8)] ml-2">BY DARK AURA</span>
+            <span class="text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.4)]">ZYNKO</span>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-300 via-fuchsia-200 to-white drop-shadow-[0_0_20px_rgba(192,132,252,0.85)] ml-2">VIP PANEL</span>
           </h1>
           <p class="text-xs sm:text-sm text-slate-300 font-mono tracking-widest mt-1.5 opacity-90 flex items-center gap-2">
             <span>POWER</span> &bull; <span>PRECISION</span> &bull; <span>VIP SECURITY</span>
@@ -250,9 +250,9 @@
           <div class="cyber-card p-5 rounded-2xl">
             <div class="flex items-center justify-between text-slate-400 mb-2">
               <span class="text-xs font-semibold uppercase tracking-wider">Total Active Keys</span>
-              <span class="text-red-400 text-lg"><svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"></path></svg></span>
+              <span class="text-purple-200 text-lg"><svg class="w-5 h-5 text-purple-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"></path></svg></span>
             </div>
-            <p id="stat-total-keys" class="font-orbitron text-2xl sm:text-3xl font-black text-red-400">0</p>
+            <p id="stat-total-keys" class="font-orbitron text-2xl sm:text-3xl font-black text-purple-200">0</p>
             <p class="text-[11px] text-slate-500 mt-1 font-mono">Active Client Licenses</p>
           </div>
 
@@ -290,25 +290,25 @@
         <!-- Quick Jump Panels -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <div class="cyber-card p-6 rounded-2xl">
-            <h3 class="font-orbitron font-bold text-sm text-red-400 uppercase tracking-wider mb-2 flex items-center gap-2">
-              <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg> Quick Key Generator</span>
+            <h3 class="font-orbitron font-bold text-sm text-purple-200 uppercase tracking-wider mb-2 flex items-center gap-2">
+              <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-purple-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg> Quick Key Generator</span>
             </h3>
             <p class="text-xs text-slate-400 mb-4">Quickly generate 1 random key with predefined durations.</p>
             <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
-              <button onclick="quickGenerate('2 Hours')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-cyan-950 hover:to-blue-950 text-slate-200 hover:text-red-300 border border-slate-800 hover:border-red-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(229,9,20,0.3)]">
-                <span class="text-red-400 font-orbitron text-sm tracking-wide">+2H</span>
+              <button onclick="quickGenerate('2 Hours')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-cyan-950 hover:to-blue-950 text-slate-200 hover:text-white border border-slate-800 hover:border-red-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+                <span class="text-purple-200 font-orbitron text-sm tracking-wide">+2H</span>
                 <span class="text-[10px] text-slate-400 font-sans">Trial Pass</span>
               </button>
-              <button onclick="quickGenerate('1 Day')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-cyan-950 hover:to-blue-950 text-slate-200 hover:text-red-300 border border-slate-800 hover:border-red-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(229,9,20,0.3)]">
-                <span class="text-red-400 font-orbitron text-sm tracking-wide">+1D</span>
+              <button onclick="quickGenerate('1 Day')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-cyan-950 hover:to-blue-950 text-slate-200 hover:text-white border border-slate-800 hover:border-red-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+                <span class="text-purple-200 font-orbitron text-sm tracking-wide">+1D</span>
                 <span class="text-[10px] text-slate-400 font-sans">24h Timer</span>
               </button>
-              <button onclick="quickGenerate('7 Days')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-cyan-950 hover:to-blue-950 text-slate-200 hover:text-red-300 border border-slate-800 hover:border-red-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(229,9,20,0.3)]">
-                <span class="text-red-400 font-orbitron text-sm tracking-wide">+7D</span>
+              <button onclick="quickGenerate('7 Days')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-cyan-950 hover:to-blue-950 text-slate-200 hover:text-white border border-slate-800 hover:border-red-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+                <span class="text-purple-200 font-orbitron text-sm tracking-wide">+7D</span>
                 <span class="text-[10px] text-slate-400 font-sans">1 Week</span>
               </button>
-              <button onclick="quickGenerate('30 Days')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-cyan-950 hover:to-blue-950 text-slate-200 hover:text-red-300 border border-slate-800 hover:border-red-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(229,9,20,0.3)]">
-                <span class="text-red-400 font-orbitron text-sm tracking-wide">+30D</span>
+              <button onclick="quickGenerate('30 Days')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-cyan-950 hover:to-blue-950 text-slate-200 hover:text-white border border-slate-800 hover:border-red-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+                <span class="text-purple-200 font-orbitron text-sm tracking-wide">+30D</span>
                 <span class="text-[10px] text-slate-400 font-sans">1 Month</span>
               </button>
               <button id="quick-btn-lifetime" onclick="quickGenerate('Lifetime')" class="btn-action-glow py-3 px-2 bg-gradient-to-br from-slate-900 to-slate-950 hover:from-yellow-950 hover:to-amber-950 text-slate-200 hover:text-yellow-300 border border-slate-800 hover:border-yellow-500/50 rounded-xl text-xs font-mono font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md hover:shadow-[0_0_15px_rgba(234,179,8,0.3)]">
@@ -336,7 +336,7 @@
       <section id="view-create-key" class="hidden space-y-6">
         <div class="cyber-card p-6 sm:p-8 rounded-2xl max-w-3xl">
           <div class="border-b border-slate-800 pb-4 mb-6">
-            <h3 class="font-orbitron text-lg font-bold text-red-400">GENERATE ACCESS KEYS</h3>
+            <h3 class="font-orbitron text-lg font-bold text-purple-200">GENERATE ACCESS KEYS</h3>
             <p class="text-xs text-slate-400 mt-1">Create single or bulk keys with strict hardware lock and expiry timers.</p>
           </div>
 
@@ -347,8 +347,8 @@
               <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">License Key String</label>
               <div class="flex gap-2">
                 <input type="text" id="gen-key-input" placeholder="Enter license key string or click Randomize..." class="flex-1 bg-slate-950/80 border border-slate-700/80 rounded-xl px-4 py-3 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-400 font-mono transition-all">
-                <button type="button" onclick="fillRandomKey()" class="btn-action-glow px-5 py-3 bg-gradient-to-r from-red-950 to-rose-950 hover:from-red-900 hover:to-rose-900 text-red-300 text-xs font-mono font-bold rounded-xl border border-red-500/40 shadow-[0_0_12px_rgba(229,9,20,0.2)] transition-all flex items-center gap-1.5">
-                  <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                <button type="button" onclick="fillRandomKey()" class="btn-action-glow px-5 py-3 bg-gradient-to-r from-red-950 to-rose-950 hover:from-red-900 hover:to-rose-900 text-white text-xs font-mono font-bold rounded-xl border border-purple-300/45 shadow-[0_0_12px_rgba(229,9,20,0.2)] transition-all flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-purple-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
                   <span>Randomize</span>
                 </button>
               </div>
@@ -395,7 +395,7 @@
               <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Sold By / Distributor Name (Anti-Leak Watermark)</label>
               <input type="text" id="gen-seller-input" placeholder="Enter seller / brand name here..." class="w-full bg-slate-950/80 border border-slate-700/80 rounded-xl px-4 py-3 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-400 font-mono transition-all">
               <p class="text-[10px] text-slate-400 font-mono mt-1.5 flex items-center gap-1">
-                <span class="text-red-400">ℹ️</span> This distributor name will be permanently displayed inside the user's mobile app login to prevent key leaking.
+                <span class="text-purple-200">ℹ️</span> This distributor name will be permanently displayed inside the user's mobile app login to prevent key leaking.
               </p>
             </div>
 
@@ -406,7 +406,7 @@
             </div>
 
             <!-- Submit Button -->
-            <button type="submit" id="btn-submit-key" class="w-full py-3.5 bg-gradient-to-r from-red-600 via-rose-600 to-red-700 hover:from-red-500 hover:to-rose-500 text-slate-950 font-orbitron font-extrabold text-xs tracking-wider rounded-xl glow-cyan-btn transition-all shadow-[0_0_25px_rgba(229,9,20,0.4)]">
+            <button type="submit" id="btn-submit-key" class="w-full py-3.5 bg-gradient-to-r from-white via-rose-600 to-red-700 hover:from-purple-300 hover:to-rose-500 text-slate-950 font-orbitron font-extrabold text-xs tracking-wider rounded-xl glow-cyan-btn transition-all shadow-[0_0_25px_rgba(229,9,20,0.4)]">
               COMMIT &amp; GENERATE KEY
             </button>
 
@@ -421,10 +421,10 @@
         <div class="cyber-card p-6 sm:p-8 rounded-2xl max-w-3xl">
           <div class="border-b border-slate-800 pb-4 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
-              <h3 class="font-orbitron text-lg font-bold text-red-400">BULK ACCESS KEY GENERATOR</h3>
-              <p class="text-xs text-slate-400 mt-1">Generate 1 to 1000 random <code class="text-red-300 font-mono">ZEROX-XXXX-XXXX</code> keys in one click.</p>
+              <h3 class="font-orbitron text-lg font-bold text-purple-200">BULK ACCESS KEY GENERATOR</h3>
+              <p class="text-xs text-slate-400 mt-1">Generate 1 to 1000 random <code class="text-white font-mono">ZEROX-XXXX-XXXX</code> keys in one click.</p>
             </div>
-            <span class="text-[10px] font-mono px-2.5 py-1 rounded-lg bg-red-950/80 border border-red-500/40 text-red-300 font-bold self-start sm:self-center">MIN: 1 &bull; MAX: 1000</span>
+            <span class="text-[10px] font-mono px-2.5 py-1 rounded-lg bg-purple-950/85 border border-purple-300/45 text-white font-bold self-start sm:self-center">MIN: 1 &bull; MAX: 1000</span>
           </div>
 
           <form id="form-bulk-keys" onsubmit="handleBulkCreateKeys(event)" class="space-y-5">
@@ -433,7 +433,7 @@
             <div>
               <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Enter Here Bulk Key Number (1 - 1000)</label>
               <input type="number" id="bulk-count-input" min="1" max="1000" value="10" required placeholder="Enter here bulk key number (1 - 1000)..." class="w-full bg-slate-950/80 border border-slate-700/80 rounded-xl px-4 py-3 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-400 font-mono transition-all">
-              <p class="text-[10px] text-slate-400 font-mono mt-1.5">Format: <code class="text-red-300">ZEROX-XXXX-XXXX</code> &bull; Minimum 1 key, Maximum 1000 keys per batch.</p>
+              <p class="text-[10px] text-slate-400 font-mono mt-1.5">Format: <code class="text-white">ZEROX-XXXX-XXXX</code> &bull; Minimum 1 key, Maximum 1000 keys per batch.</p>
             </div>
 
             <!-- Duration & Device Limit (No Lifetime in Bulk) -->
@@ -483,7 +483,7 @@
             </div>
 
             <!-- Submit Button -->
-            <button type="submit" id="btn-submit-bulk-keys" class="w-full py-3.5 bg-gradient-to-r from-red-600 via-rose-600 to-red-700 hover:from-red-500 hover:to-rose-500 text-white font-orbitron font-extrabold text-xs tracking-wider rounded-xl glow-cyan-btn transition-all shadow-[0_0_25px_rgba(229,9,20,0.4)]">
+            <button type="submit" id="btn-submit-bulk-keys" class="w-full py-3.5 bg-gradient-to-r from-white via-rose-600 to-red-700 hover:from-purple-300 hover:to-rose-500 text-white font-orbitron font-extrabold text-xs tracking-wider rounded-xl glow-cyan-btn transition-all shadow-[0_0_25px_rgba(229,9,20,0.4)]">
               GENERATE BULK KEYS
             </button>
 
@@ -497,12 +497,12 @@
                 <h4 class="font-orbitron text-xs font-bold text-emerald-400 uppercase tracking-wider">Generated Keys (Line By Line)</h4>
                 <span id="bulk-generated-count-pill" class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-emerald-300 font-bold">0 KEYS</span>
               </div>
-              <button type="button" id="btn-copy-all-bulk" onclick="copyAllBulkKeys()" class="btn-action-glow px-4 py-2 bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-orbitron font-bold text-xs rounded-xl shadow-[0_0_15px_rgba(229,9,20,0.35)] transition-all flex items-center justify-center gap-2">
+              <button type="button" id="btn-copy-all-bulk" onclick="copyAllBulkKeys()" class="btn-action-glow px-4 py-2 bg-gradient-to-r from-white to-purple-600 hover:from-purple-300 hover:to-rose-500 text-white font-orbitron font-bold text-xs rounded-xl shadow-[0_0_15px_rgba(229,9,20,0.35)] transition-all flex items-center justify-center gap-2">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
                 <span id="btn-copy-all-bulk-text">COPY ALL KEYS</span>
               </button>
             </div>
-            <textarea id="bulk-output-textarea" readonly rows="10" class="w-full bg-slate-950 border border-red-500/40 rounded-xl p-4 text-xs text-red-300 font-mono leading-relaxed focus:outline-none select-all"></textarea>
+            <textarea id="bulk-output-textarea" readonly rows="10" class="w-full bg-slate-950 border border-purple-300/45 rounded-xl p-4 text-xs text-white font-mono leading-relaxed focus:outline-none select-all"></textarea>
           </div>
         </div>
       </section>
@@ -516,7 +516,7 @@
         <div class="cyber-card p-4 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-3 border border-slate-800">
           <div class="relative w-full sm:w-80">
             <input type="text" id="search-key-input" oninput="filterKeysTable()" placeholder="Search key name, seller or notes..." class="w-full bg-slate-950/80 border border-slate-700/80 rounded-xl pl-10 pr-3 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-400 font-mono transition-all">
-            <svg class="w-4 h-4 text-red-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <svg class="w-4 h-4 text-purple-200 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
           </div>
 
           <div class="flex items-center gap-2.5 w-full sm:w-auto justify-end flex-wrap">
@@ -536,13 +536,13 @@
                 <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                 <span>Delete Expired Keys</span>
               </button>
-              <button onclick="actionDeleteAllKeys()" class="btn-action-glow px-3 py-2 bg-gradient-to-r from-red-950 to-rose-950 hover:from-red-600 hover:to-rose-600 text-red-200 hover:text-white border border-red-500/40 text-xs font-mono font-bold rounded-xl shadow-[0_0_12px_rgba(239,68,68,0.25)] transition-all flex items-center gap-1.5" title="Permanently delete all keys from registry">
-                <svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+              <button onclick="actionDeleteAllKeys()" class="btn-action-glow px-3 py-2 bg-gradient-to-r from-red-950 to-rose-950 hover:from-white hover:to-purple-600 text-red-200 hover:text-white border border-purple-300/45 text-xs font-mono font-bold rounded-xl shadow-[0_0_12px_rgba(168,85,247,0.38)] transition-all flex items-center gap-1.5" title="Permanently delete all keys from registry">
+                <svg class="w-3.5 h-3.5 text-purple-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
                 <span>Delete All Keys</span>
               </button>
             </div>
 
-            <button onclick="refreshData()" class="btn-action-glow p-2.5 bg-slate-900 border border-slate-700 hover:border-red-500 rounded-xl text-red-400 text-xs transition-all hover:bg-red-950/40 shadow-sm" title="Refresh Table">
+            <button onclick="refreshData()" class="btn-action-glow p-2.5 bg-slate-900 border border-slate-700 hover:border-red-500 rounded-xl text-purple-200 text-xs transition-all hover:bg-red-950/40 shadow-sm" title="Refresh Table">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
             </button>
           </div>
@@ -566,7 +566,7 @@
                 <tr>
                   <td colspan="6" class="p-8 text-center text-slate-500">
                     <div class="flex items-center justify-center gap-3">
-                      <svg class="w-5 h-5 text-red-400 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m0 14v1m8-8h-1M5 12H4m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"></path></svg>
+                      <svg class="w-5 h-5 text-purple-200 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m0 14v1m8-8h-1M5 12H4m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"></path></svg>
                       <span>Synchronizing license registry...</span>
                     </div>
                   </td>
@@ -643,8 +643,8 @@
                 <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                 <span>Delete Expired Resellers</span>
               </button>
-              <button onclick="actionDeleteAllResellers()" class="btn-action-glow px-3 py-2 bg-gradient-to-r from-red-950 to-rose-950 hover:from-red-600 hover:to-rose-600 text-red-200 hover:text-white border border-red-500/40 text-xs font-mono font-bold rounded-xl shadow-[0_0_12px_rgba(239,68,68,0.25)] transition-all flex items-center gap-1.5" title="Delete all resellers">
-                <svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+              <button onclick="actionDeleteAllResellers()" class="btn-action-glow px-3 py-2 bg-gradient-to-r from-red-950 to-rose-950 hover:from-white hover:to-purple-600 text-red-200 hover:text-white border border-purple-300/45 text-xs font-mono font-bold rounded-xl shadow-[0_0_12px_rgba(168,85,247,0.38)] transition-all flex items-center gap-1.5" title="Delete all resellers">
+                <svg class="w-3.5 h-3.5 text-purple-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
                 <span>Delete All Resellers</span>
               </button>
             </div>
@@ -678,7 +678,7 @@
       <section id="view-server-settings" class="hidden space-y-6">
         <div class="cyber-card p-6 sm:p-8 rounded-2xl max-w-3xl space-y-6">
           <div class="border-b border-slate-800 pb-4">
-            <h3 class="font-orbitron text-lg font-bold text-red-400">SERVER &amp; MOBILE CHEAT ENGINE CONTROL</h3>
+            <h3 class="font-orbitron text-lg font-bold text-purple-200">SERVER &amp; MOBILE CHEAT ENGINE CONTROL</h3>
             <p class="text-xs text-slate-400 mt-1">Real-time Cloudflare master switches: control app maintenance, version enforcement, and individual cheat modules.</p>
           </div>
 
@@ -704,7 +704,7 @@
 
             <!-- Cheat Feature Switches Grid -->
             <div>
-              <label class="block text-xs font-semibold text-red-400 uppercase tracking-wider mb-3">Remote Cheat Modules Control (Instant Kill-Switches)</label>
+              <label class="block text-xs font-semibold text-purple-200 uppercase tracking-wider mb-3">Remote Cheat Modules Control (Instant Kill-Switches)</label>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                 
                 <!-- Floating Mod Switch -->
@@ -713,7 +713,7 @@
                     <p class="text-xs font-bold text-slate-200">Floating Menu Mod</p>
                     <p class="text-[10px] text-slate-500 font-mono">Master floating overlay</p>
                   </div>
-                  <select id="setting-enable-floating" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-red-300">
+                  <select id="setting-enable-floating" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-white">
                     <option value="true">ENABLED</option>
                     <option value="false">DISABLED</option>
                   </select>
@@ -725,7 +725,7 @@
                     <p class="text-xs font-bold text-slate-200">Aim Drag</p>
                     <p class="text-[10px] text-slate-500 font-mono">Button 1 Switch</p>
                   </div>
-                  <select id="setting-enable-neck" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-red-300">
+                  <select id="setting-enable-neck" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-white">
                     <option value="true">ENABLED</option>
                     <option value="false">DISABLED</option>
                   </select>
@@ -737,7 +737,7 @@
                     <p class="text-xs font-bold text-slate-200">Aimbot Hips</p>
                     <p class="text-[10px] text-slate-500 font-mono">Button 2 Switch</p>
                   </div>
-                  <select id="setting-enable-body" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-red-300">
+                  <select id="setting-enable-body" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-white">
                     <option value="true">ENABLED</option>
                     <option value="false">DISABLED</option>
                   </select>
@@ -749,7 +749,7 @@
                     <p class="text-xs font-bold text-slate-200">Chams Master Switch</p>
                     <p class="text-[10px] text-slate-500 font-mono">Enable/Disable both Chams</p>
                   </div>
-                  <select id="setting-enable-chams" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-red-300">
+                  <select id="setting-enable-chams" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-white">
                     <option value="true">ENABLED</option>
                     <option value="false">DISABLED</option>
                   </select>
@@ -803,7 +803,7 @@
             <!-- Outdated Version Alert Message -->
             <div>
               <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Update Required Message (Shown if user has older version)</label>
-              <input type="text" id="setting-outdated-msg" placeholder="App version outdated! Please update to ZEROX PANEL to continue." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2 text-xs text-slate-200 font-mono">
+              <input type="text" id="setting-outdated-msg" placeholder="App version outdated! Please update to ZYNKO PANEL to continue." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2 text-xs text-slate-200 font-mono">
             </div>
 
             <!-- GET FREE KEY SHORTENER & ANTI-BYPASS SECURITY -->
@@ -837,16 +837,16 @@
 
               <div class="p-3 bg-black/60 rounded-xl border border-slate-800 text-[10px] text-slate-400 space-y-1">
                 <div class="text-slate-300 font-bold">🔗 Earnlinks Final Destination URL (Copy this exact link into Earnlinks):</div>
-                <div class="font-mono text-red-400 select-all break-all" id="preview-earnlinks-dest">https://zerox-auth.hrrusher808.workers.dev/get_free_key?pass=ZEROX_FREE_PASS_2026</div>
+                <div class="font-mono text-purple-200 select-all break-all" id="preview-earnlinks-dest">https://zerox-auth.hrrusher808.workers.dev/get_free_key?pass=ZEROX_FREE_PASS_2026</div>
                 <div class="text-[9px] text-emerald-400/90">✓ Anti-Bypass Guard: Anyone opening this link directly without the secret pass or before shortener is configured will be blocked!</div>
               </div>
             </div>
 
             <!-- DYNAMIC ONLINE CODE MANAGER -->
-            <div class="p-4 bg-slate-950/90 rounded-2xl border border-red-500/30 space-y-4">
+            <div class="p-4 bg-slate-950/90 rounded-2xl border border-purple-300/35 space-y-4">
               <div class="flex items-center justify-between border-b border-slate-800 pb-2">
-                <span class="text-xs font-bold text-red-400 uppercase tracking-widest font-orbitron">● Dynamic Online Code Manager</span>
-                <span class="text-[9px] font-mono px-2 py-0.5 rounded bg-red-950 text-red-300 border border-red-500/40">v1.0 LIVE</span>
+                <span class="text-xs font-bold text-purple-200 uppercase tracking-widest font-orbitron">● Dynamic Online Code Manager</span>
+                <span class="text-[9px] font-mono px-2 py-0.5 rounded bg-red-950 text-white border border-purple-300/45">v1.0 LIVE</span>
               </div>
 
               <!-- Aim Drag Offsets JSON -->
@@ -857,7 +857,7 @@
                     AIM DRAG OFFSETS
                   </label>
                   <div>
-                    <button type="button" onclick="formatNeckOffsetsJson()" class="btn-action-glow px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-red-300 font-mono text-xs border border-slate-700 transition-all shadow-sm">
+                    <button type="button" onclick="formatNeckOffsetsJson()" class="btn-action-glow px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-mono text-xs border border-slate-700 transition-all shadow-sm">
                       Format JSON
                     </button>
                   </div>
@@ -890,7 +890,7 @@
               </div>
             </div>
 
-            <button type="submit" id="btn-save-settings" class="w-full py-3.5 bg-gradient-to-r from-red-600 via-rose-600 to-red-700 hover:from-red-500 hover:to-rose-500 text-white font-orbitron font-extrabold text-xs tracking-wider rounded-xl glow-cyan-btn transition-all shadow-[0_0_25px_rgba(229,9,20,0.4)]">
+            <button type="submit" id="btn-save-settings" class="w-full py-3.5 bg-gradient-to-r from-white via-rose-600 to-red-700 hover:from-purple-300 hover:to-rose-500 text-white font-orbitron font-extrabold text-xs tracking-wider rounded-xl glow-cyan-btn transition-all shadow-[0_0_25px_rgba(229,9,20,0.4)]">
               SAVE SERVER &amp; CHEAT CONFIGURATION
             </button>
 
@@ -906,7 +906,7 @@
   <!-- KEY CREATED POPUP MODAL (TELEGRAM COPY READY) -->
   <!-- ========================================================================= -->
   <div id="modal-key-success" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md hidden transition-all duration-300">
-    <div class="relative w-full max-w-md bg-slate-900 border border-red-500/40 rounded-2xl p-6 shadow-[0_0_50px_rgba(229,9,20,0.3)] cyber-card">
+    <div class="relative w-full max-w-md bg-slate-900 border border-purple-300/45 rounded-2xl p-6 shadow-[0_0_50px_rgba(229,9,20,0.3)] cyber-card">
       
       <!-- Top Glowing Line -->
       <div class="absolute -top-[1px] left-1/4 right-1/4 h-[2px] bg-gradient-to-r from-transparent via-red-500 to-transparent"></div>
@@ -914,13 +914,13 @@
       <!-- Modal Header -->
       <div class="flex items-center justify-between pb-3 border-b border-slate-800">
         <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-lg bg-red-950 border border-red-500/40 flex items-center justify-center text-red-400 shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+          <div class="w-8 h-8 rounded-lg bg-red-950 border border-purple-300/45 flex items-center justify-center text-purple-200 shadow-[0_0_15px_rgba(229,9,20,0.3)]">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
             </svg>
           </div>
           <div>
-            <h3 id="modal-key-title" class="text-xs font-bold font-orbitron text-red-400 tracking-wider">KEY CREATED SUCCESSFULLY</h3>
+            <h3 id="modal-key-title" class="text-xs font-bold font-orbitron text-purple-200 tracking-wider">KEY CREATED SUCCESSFULLY</h3>
             <p class="text-[10px] text-slate-400 font-mono">Ready to share &amp; copy for Telegram</p>
           </div>
         </div>
@@ -929,18 +929,18 @@
 
       <!-- Formatted Card Preview (Telegram Style) -->
       <div class="mt-4 p-4 rounded-xl bg-slate-950 border border-slate-800 font-mono text-xs space-y-3 relative select-text">
-        <div class="text-[12px] font-bold text-red-400 tracking-wider flex items-center justify-between" id="preview-header-title">
-          <span>ZEROX PANEL VIP KEY</span>
-          <span class="text-[9px] px-1.5 py-0.5 rounded bg-red-950 text-red-300 border border-red-500/40 font-mono">TG FORMAT</span>
+        <div class="text-[12px] font-bold text-purple-200 tracking-wider flex items-center justify-between" id="preview-header-title">
+          <span>ZYNKO PANEL VIP KEY</span>
+          <span class="text-[9px] px-1.5 py-0.5 rounded bg-red-950 text-white border border-purple-300/45 font-mono">TG FORMAT</span>
         </div>
         
         <!-- Key Monospace Box with Quick Copy -->
-        <div class="p-3 rounded-xl bg-slate-900 border border-red-500/30 flex items-center justify-between gap-2">
+        <div class="p-3 rounded-xl bg-slate-900 border border-purple-300/35 flex items-center justify-between gap-2">
           <div class="overflow-hidden">
             <span class="text-slate-400 text-[10px] block mb-0.5 font-sans uppercase font-semibold">LICENSE KEY -</span>
-            <code id="preview-key" class="text-red-300 font-bold tracking-widest font-mono text-xs select-all">ZEROX-XXXX-XXXX</code>
+            <code id="preview-key" class="text-white font-bold tracking-widest font-mono text-xs select-all">ZEROX-XXXX-XXXX</code>
           </div>
-          <button type="button" id="btn-copy-raw-key" onclick="copyRawKeyOnly()" class="px-3 py-1.5 text-[10px] rounded-lg bg-red-950 hover:bg-red-900 text-red-300 border border-red-500/40 font-mono font-bold transition-all shadow-[0_0_10px_rgba(229,9,20,0.2)]">
+          <button type="button" id="btn-copy-raw-key" onclick="copyRawKeyOnly()" class="px-3 py-1.5 text-[10px] rounded-lg bg-red-950 hover:bg-red-900 text-white border border-purple-300/45 font-mono font-bold transition-all shadow-[0_0_10px_rgba(229,9,20,0.2)]">
             Copy Key
           </button>
         </div>
@@ -958,12 +958,12 @@
 
           <div class="text-slate-300 flex items-center justify-between">
             <span class="text-slate-400">SELLER NAME -</span>
-            <span id="preview-seller" class="text-yellow-300 font-semibold font-mono">ZEROX PANEL OFFICIAL</span>
+            <span id="preview-seller" class="text-yellow-300 font-semibold font-mono">ZYNKO PANEL OFFICIAL</span>
           </div>
 
           <div class="text-slate-300 flex items-center justify-between">
             <span class="text-slate-400">OFFICIAL TG -</span>
-            <span id="preview-tg" class="text-red-400 font-semibold font-mono">@darkauramodz</span>
+            <span id="preview-tg" class="text-purple-200 font-semibold font-mono">@darkauramodz</span>
           </div>
         </div>
       </div>
@@ -974,7 +974,7 @@
 
       <!-- Action Buttons -->
       <div class="mt-5 flex items-center gap-2.5">
-        <button type="button" id="btn-copy-details" onclick="copyFullKeyDetails()" class="flex-1 py-3 bg-gradient-to-r from-red-600 via-rose-600 to-red-700 hover:from-red-500 hover:to-rose-500 text-white font-orbitron font-bold text-xs rounded-xl shadow-[0_0_20px_rgba(229,9,20,0.35)] transition-all flex items-center justify-center gap-2">
+        <button type="button" id="btn-copy-details" onclick="copyFullKeyDetails()" class="flex-1 py-3 bg-gradient-to-r from-white via-rose-600 to-red-700 hover:from-purple-300 hover:to-rose-500 text-white font-orbitron font-bold text-xs rounded-xl shadow-[0_0_20px_rgba(229,9,20,0.35)] transition-all flex items-center justify-center gap-2">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
           </svg>
@@ -1298,7 +1298,7 @@
             ${count} Connected (Unlimited)
           </span>`;
         } else {
-          deviceBadge = `<span class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-red-950/90 to-rose-950/90 border border-red-500/50 text-red-300 font-extrabold text-xs inline-flex items-center gap-2 shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+          deviceBadge = `<span class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-red-950/90 to-rose-950/90 border border-red-500/50 text-white font-extrabold text-xs inline-flex items-center gap-2 shadow-[0_0_15px_rgba(229,9,20,0.3)]">
             <span class="w-2 h-2 rounded-full bg-red-400 animate-pulse"></span>
             ${count} / ${limitDisplay} Connected
           </span>`;
@@ -1340,13 +1340,13 @@
           const isExpired = (!isNaN(expDate.getTime()) && msLeft <= 0) || keyData.status === "expired";
 
           if (isExpired) {
-            statusBadge = `<span class="px-3 py-1 rounded-full text-[10px] font-extrabold tracking-wider bg-red-950/90 text-red-400 border border-red-500/50 inline-flex items-center gap-1.5 shadow-[0_0_10px_rgba(239,68,68,0.25)]"><span class="w-1.5 h-1.5 rounded-full bg-red-400"></span>EXPIRED</span>`;
+            statusBadge = `<span class="px-3 py-1 rounded-full text-[10px] font-extrabold tracking-wider bg-red-950/90 text-purple-200 border border-red-500/50 inline-flex items-center gap-1.5 shadow-[0_0_10px_rgba(168,85,247,0.38)]"><span class="w-1.5 h-1.5 rounded-full bg-red-400"></span>EXPIRED</span>`;
             expiryDisplay = `
               <div class="space-y-0.5">
-                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-red-950/80 border border-red-500/50 text-red-300 font-bold text-xs shadow-[0_0_10px_rgba(239,68,68,0.25)]">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-purple-950/85 border border-red-500/50 text-white font-bold text-xs shadow-[0_0_10px_rgba(168,85,247,0.38)]">
                   Expired
                 </div>
-                <p class="text-[10px] text-red-400/80 font-mono mt-1">Expired: ${formatShortDate(expDate)}</p>
+                <p class="text-[10px] text-purple-200/80 font-mono mt-1">Expired: ${formatShortDate(expDate)}</p>
               </div>
             `;
           } else {
@@ -1383,9 +1383,9 @@
         tr.innerHTML = `
           <td class="py-4 px-5">
             <div class="flex items-center gap-2 mb-1">
-              <div class="px-3 py-1.5 rounded-xl bg-red-950/70 border border-red-500/40 text-red-300 font-bold font-mono text-xs tracking-wider flex items-center gap-2 group cursor-pointer hover:border-red-400 transition-all shadow-[0_0_12px_rgba(229,9,20,0.18)]" onclick="navigator.clipboard.writeText('${keyName}'); alert('Key copied to clipboard: ${keyName}');" title="Click to copy key">
+              <div class="px-3 py-1.5 rounded-xl bg-purple-950/80 border border-purple-300/45 text-white font-bold font-mono text-xs tracking-wider flex items-center gap-2 group cursor-pointer hover:border-red-400 transition-all shadow-[0_0_12px_rgba(229,9,20,0.18)]" onclick="navigator.clipboard.writeText('${keyName}'); alert('Key copied to clipboard: ${keyName}');" title="Click to copy key">
                 <span>${keyName}</span>
-                <svg class="w-3.5 h-3.5 text-red-400/70 group-hover:text-red-200 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                <svg class="w-3.5 h-3.5 text-purple-200/70 group-hover:text-red-200 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
               </div>
             </div>
             ${keyData.seller ? `
@@ -1399,8 +1399,8 @@
             ${keyData.notes ? `<p class="text-[10px] text-slate-400 font-mono mt-1 italic pl-0.5">${keyData.notes}</p>` : ''}
           </td>
           <td class="py-4 px-4 text-slate-300">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-red-950/90 to-rose-950/90 border border-red-500/40 text-red-300 font-bold text-[11px] shadow-[0_0_10px_rgba(229,9,20,0.15)] font-mono">
-              <svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-red-950/90 to-rose-950/90 border border-purple-300/45 text-white font-bold text-[11px] shadow-[0_0_10px_rgba(229,9,20,0.15)] font-mono">
+              <svg class="w-3.5 h-3.5 text-purple-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
               ${keyData.tier || 'VIP'}
             </span>
           </td>
@@ -1419,11 +1419,11 @@
                 <svg class="w-3.5 h-3.5 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
                 <span>Reset HWID</span>
               </button>
-              <button onclick="actionAddDays('${keyName}')" class="btn-action-glow inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-gradient-to-r from-red-900/80 to-rose-900/80 hover:from-red-600 hover:to-rose-600 text-red-200 hover:text-white border border-red-500/40 text-xs font-bold font-mono shadow-[0_0_10px_rgba(229,9,20,0.2)] hover:shadow-[0_0_18px_rgba(229,9,20,0.5)] transition-all" title="Add Days / Extend Expiry">
+              <button onclick="actionAddDays('${keyName}')" class="btn-action-glow inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-gradient-to-r from-red-900/80 to-rose-900/80 hover:from-white hover:to-purple-600 text-red-200 hover:text-white border border-purple-300/45 text-xs font-bold font-mono shadow-[0_0_10px_rgba(229,9,20,0.2)] hover:shadow-[0_0_18px_rgba(229,9,20,0.5)] transition-all" title="Add Days / Extend Expiry">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
                 <span>+Days</span>
               </button>
-              <button onclick="actionDeleteKey('${keyName}')" class="btn-action-glow inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-red-950/80 to-rose-950/80 hover:from-red-600 hover:to-rose-600 text-red-300 hover:text-white border border-red-500/40 text-xs font-bold font-mono shadow-[0_0_8px_rgba(239,68,68,0.2)] hover:shadow-[0_0_15px_rgba(239,68,68,0.5)] transition-all" title="Delete Key">
+              <button onclick="actionDeleteKey('${keyName}')" class="btn-action-glow inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-red-950/80 to-rose-950/80 hover:from-white hover:to-purple-600 text-white hover:text-white border border-purple-300/45 text-xs font-bold font-mono shadow-[0_0_8px_rgba(239,68,68,0.2)] hover:shadow-[0_0_15px_rgba(239,68,68,0.5)] transition-all" title="Delete Key">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
                 <span>Delete</span>
               </button>
@@ -1456,7 +1456,7 @@
             <span class="px-3 py-1.5 rounded-xl bg-yellow-950/70 border border-yellow-500/40 text-yellow-300 font-bold font-mono text-xs tracking-wider inline-block shadow-[0_0_10px_rgba(234,179,8,0.15)]">${rKey}</span>
           </td>
           <td class="py-4 px-4">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-red-950/80 border border-red-500/40 text-red-300 font-bold font-mono text-xs shadow-[0_0_10px_rgba(229,9,20,0.15)]">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-950/85 border border-purple-300/45 text-white font-bold font-mono text-xs shadow-[0_0_10px_rgba(229,9,20,0.15)]">
               ${rData.credits ?? 'Unlimited'} Credits
             </span>
           </td>
@@ -1473,7 +1473,7 @@
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
                 <span>Add Credits</span>
               </button>
-              <button onclick="actionDeleteReseller('${rKey}')" class="btn-action-glow inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-red-950/80 to-rose-950/80 hover:from-red-600 hover:to-rose-600 text-red-300 hover:text-white border border-red-500/40 text-xs font-bold font-mono shadow-[0_0_8px_rgba(239,68,68,0.2)] hover:shadow-[0_0_15px_rgba(239,68,68,0.5)] transition-all">
+              <button onclick="actionDeleteReseller('${rKey}')" class="btn-action-glow inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-red-950/80 to-rose-950/80 hover:from-white hover:to-purple-600 text-white hover:text-white border border-purple-300/45 text-xs font-bold font-mono shadow-[0_0_8px_rgba(239,68,68,0.2)] hover:shadow-[0_0_15px_rgba(239,68,68,0.5)] transition-all">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
                 <span>Delete</span>
               </button>
@@ -1567,11 +1567,11 @@
 
       if (modalTitleElem) modalTitleElem.innerText = data.modalTitle || "KEY CREATED SUCCESSFULLY";
       if (headerTitleElem && headerTitleElem.firstElementChild) {
-        headerTitleElem.firstElementChild.innerText = data.headerTitle || "ZEROX PANEL VIP KEY";
+        headerTitleElem.firstElementChild.innerText = data.headerTitle || "ZYNKO PANEL VIP KEY";
       }
       if (keyElem) keyElem.innerText = data.key || "";
       if (validityElem) validityElem.innerText = data.validity || "Permanent / Lifetime";
-      if (sellerElem) sellerElem.innerText = data.seller || "ZEROX PANEL OFFICIAL";
+      if (sellerElem) sellerElem.innerText = data.seller || "ZYNKO PANEL OFFICIAL";
       if (tgElem) tgElem.innerText = data.officialTg || "@darkauramodz";
 
       if (creditsRow && creditsElem) {
@@ -1600,7 +1600,7 @@
 
     async function copyFullKeyDetails() {
       if (!currentModalData) return;
-      let text = `${currentModalData.headerTitle || "ZEROX PANEL VIP KEY"}
+      let text = `${currentModalData.headerTitle || "ZYNKO PANEL VIP KEY"}
 `;
       text += `LICENSE KEY - \`${currentModalData.key}\`
 `;
@@ -1673,11 +1673,11 @@
 
       const success = await saveNewKey(keyName, tier, durationVal, "1", "Quick generated key", "");
       if (success) {
-        const sellerName = session.role === 'owner' ? 'ZEROX PANEL OFFICIAL' : session.key;
+        const sellerName = session.role === 'owner' ? 'ZYNKO PANEL OFFICIAL' : session.key;
         const validityStr = calculateExpiryTargetDate(durationVal);
         showKeyCreatedModal({
           modalTitle: "KEY CREATED SUCCESSFULLY",
-          headerTitle: "ZEROX PANEL VIP KEY",
+          headerTitle: "ZYNKO PANEL VIP KEY",
           key: keyName,
           validity: validityStr,
           seller: sellerName,
@@ -1723,12 +1723,12 @@
       submitBtn.innerText = "COMMIT & GENERATE KEY";
 
       if (success) {
-        const sellerName = seller || (session.role === 'owner' ? 'ZEROX PANEL OFFICIAL' : session.key);
+        const sellerName = seller || (session.role === 'owner' ? 'ZYNKO PANEL OFFICIAL' : session.key);
         const validityStr = calculateExpiryTargetDate(durationVal);
 
         showKeyCreatedModal({
           modalTitle: "KEY CREATED SUCCESSFULLY",
-          headerTitle: "ZEROX PANEL VIP KEY",
+          headerTitle: "ZYNKO PANEL VIP KEY",
           key: keyName,
           validity: validityStr,
           seller: sellerName,
@@ -1762,7 +1762,7 @@
             expires: isLifetime ? "Never" : "Not Activated",
             deviceLimit: deviceLimit,
             notes: notes,
-            seller: seller || (session.role === 'owner' ? 'ZEROX PANEL OFFICIAL' : session.key)
+            seller: seller || (session.role === 'owner' ? 'ZYNKO PANEL OFFICIAL' : session.key)
           })
         });
 
@@ -1829,7 +1829,7 @@
             durationHours: durHours,
             deviceLimit: deviceLimit,
             notes: notes,
-            seller: seller || (session.role === 'owner' ? 'ZEROX PANEL OFFICIAL' : session.key)
+            seller: seller || (session.role === 'owner' ? 'ZYNKO PANEL OFFICIAL' : session.key)
           })
         });
 
@@ -2083,11 +2083,11 @@
 
           showKeyCreatedModal({
             modalTitle: "RESELLER REGISTERED SUCCESSFULLY",
-            headerTitle: "ZEROX PANEL VIP KEY",
+            headerTitle: "ZYNKO PANEL VIP KEY",
             key: rKey,
             credits: `${credits} Keys`,
             validity: validityStr,
-            seller: session.role === 'owner' ? 'ZEROX PANEL OFFICIAL' : session.key,
+            seller: session.role === 'owner' ? 'ZYNKO PANEL OFFICIAL' : session.key,
             officialTg: "@darkauramodz"
           });
 

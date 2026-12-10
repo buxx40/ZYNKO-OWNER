@@ -3,36 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ZEROX PANEL KEY SYSTEM</title>
+  <title>ZYNKO PANEL KEY SYSTEM</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Montserrat:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-abyss: #030a06;
-      --green-core: #10b981;
-      --green-dark: #047857;
-      --green-bright: #34d399;
-      --gold-accent: #e0a96d;
-      --pale-warm: #ecfdf5;
-      --muted-green: #7bb89e;
-      --glass-border: rgba(16, 185, 129, 0.28);
-      --glass-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.85);
-      --glass-blur: blur(12px) saturate(150%);
-      --green-glow: 0 0 25px rgba(16, 185, 129, 0.28);
+      --bg-abyss: #070311;
+      --purple-core: #8b5cf6;
+      --purple-dark: #5b21b6;
+      --purple-bright: #c084fc;
+      --white-accent: #ffffff;
+      --pale-lavender: #f5f3ff;
+      --muted-purple: #c4b5fd;
+      --glass-border: rgba(233, 213, 255, 0.4);
+      --glass-shadow: 0 20px 50px -10px rgba(3, 1, 10, 0.92);
+      --glass-blur: blur(16px) saturate(165%);
+      --purple-glow: 0 0 36px rgba(139, 92, 246, 0.38), 0 0 14px rgba(255, 255, 255, 0.16);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     html, body {
       width: 100%;
       min-height: 100vh;
       background-color: var(--bg-abyss);
-      color: var(--pale-warm);
+      color: var(--pale-lavender);
       font-family: 'Montserrat', sans-serif;
       overflow-x: hidden;
       user-select: none;
@@ -46,7 +42,6 @@
       position: relative;
     }
 
-    /* Fullscreen Background Video (Sharp & Unfiltered) */
     .bg-video {
       position: fixed;
       inset: 0;
@@ -56,16 +51,13 @@
       object-position: center 20%;
       z-index: 0;
       opacity: 1;
-      filter: contrast(1.06) saturate(1.1);
+      filter: contrast(1.06) saturate(1.12);
       transition: opacity 0.4s ease;
       pointer-events: none;
     }
 
-    .bg-video.hidden-video {
-      opacity: 0;
-    }
+    .bg-video.hidden-video { opacity: 0; }
 
-    /* Minimal Edge Vignette (Center stays 100% clear) */
     .video-overlay-tint {
       position: fixed;
       inset: 0;
@@ -73,13 +65,12 @@
       pointer-events: none;
       background: radial-gradient(
         circle at 50% 42%,
-        rgba(0, 0, 0, 0) 0%,
-        rgba(3, 10, 6, 0.28) 70%,
-        rgba(1, 4, 2, 0.65) 100%
+        rgba(139, 92, 246, 0.08) 0%,
+        rgba(17, 7, 36, 0.44) 68%,
+        rgba(5, 2, 12, 0.8) 100%
       );
     }
 
-    /* White Rain / Star Streaks Canvas */
     #rainCanvas {
       position: fixed;
       inset: 0;
@@ -87,10 +78,9 @@
       height: 100vh;
       z-index: 2;
       pointer-events: none;
-      opacity: 0.85;
+      opacity: 0.9;
     }
 
-    /* Top-Right Floating Controls Bar */
     .top-controls-bar {
       position: fixed;
       top: 18px;
@@ -101,7 +91,7 @@
       gap: 8px;
       padding: 6px 8px;
       border-radius: 999px;
-      background: rgba(6, 20, 12, 0.55);
+      background: rgba(20, 9, 44, 0.74);
       border: 1px solid var(--glass-border);
       backdrop-filter: var(--glass-blur);
       -webkit-backdrop-filter: var(--glass-blur);
@@ -112,9 +102,9 @@
       width: 34px;
       height: 34px;
       border-radius: 50%;
-      border: 1px solid rgba(16, 185, 129, 0.3);
-      background: rgba(6, 20, 12, 0.6);
-      color: var(--muted-green);
+      border: 1px solid rgba(233, 213, 255, 0.35);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--pale-lavender);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -124,16 +114,17 @@
     }
 
     .ctrl-btn:hover {
-      border-color: var(--green-bright);
+      border-color: var(--white-accent);
       color: #ffffff;
       transform: scale(1.06);
+      box-shadow: 0 0 14px rgba(255, 255, 255, 0.28);
     }
 
     .ctrl-btn.active {
-      background: linear-gradient(135deg, var(--green-dark), var(--green-core));
-      border-color: var(--green-bright);
-      color: #ffffff;
-      box-shadow: 0 0 15px rgba(16, 185, 129, 0.45);
+      background: linear-gradient(135deg, #ffffff 0%, #c084fc 55%, #7e22ce 100%);
+      border-color: #ffffff;
+      color: #140529;
+      box-shadow: 0 0 18px rgba(168, 85, 247, 0.58);
     }
 
     .ctrl-btn svg {
@@ -146,7 +137,6 @@
       stroke-linejoin: round;
     }
 
-    /* Main Centered Card Wrapper */
     .portal-shell {
       position: relative;
       z-index: 10;
@@ -157,7 +147,6 @@
       align-items: center;
     }
 
-    /* Hero Header Above Card */
     .hero-block {
       text-align: center;
       margin-bottom: 18px;
@@ -169,35 +158,34 @@
       font-size: 10px;
       font-weight: 800;
       letter-spacing: 3.5px;
-      color: var(--gold-accent);
+      color: #ffffff;
       text-transform: uppercase;
-      text-shadow: 0 0 10px rgba(224, 169, 109, 0.45);
+      text-shadow: 0 0 14px rgba(192, 132, 252, 0.85);
       margin-bottom: 6px;
     }
 
     .hero-title {
       font-family: 'Cinzel', serif;
-      font-size: 27px;
+      font-size: 28px;
       font-weight: 900;
       letter-spacing: 4px;
       text-transform: uppercase;
       color: #ffffff;
       text-shadow:
-        0 2px 10px rgba(0, 0, 0, 0.95),
-        0 0 25px rgba(16, 185, 129, 0.45);
+        0 2px 12px rgba(0, 0, 0, 0.95),
+        0 0 30px rgba(168, 85, 247, 0.8);
       line-height: 1.15;
     }
 
     .hero-motto {
       margin-top: 6px;
       font-size: 9px;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: var(--muted-green);
+      color: var(--muted-purple);
     }
 
-    /* Symmetrical Side Badges */
     .badges-row {
       display: flex;
       align-items: center;
@@ -215,17 +203,17 @@
       gap: 8px;
       padding: 7px 12px;
       border-radius: 999px;
-      background: rgba(8, 28, 18, 0.6);
+      background: rgba(23, 10, 50, 0.74);
       border: 1px solid var(--glass-border);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
     }
 
     .ninja-tag svg {
       width: 15px;
       height: 15px;
-      stroke: var(--gold-accent);
+      stroke: #ffffff;
       fill: none;
       stroke-width: 1.8;
       flex-shrink: 0;
@@ -235,8 +223,8 @@
       font-family: 'Noto Serif JP', serif;
       font-size: 13px;
       font-weight: 700;
-      color: var(--pale-warm);
-      text-shadow: 0 0 8px var(--green-core);
+      color: #ffffff;
+      text-shadow: 0 0 10px var(--purple-bright);
     }
 
     .ninja-tag .tag-label {
@@ -244,10 +232,9 @@
       font-weight: 700;
       letter-spacing: 1.5px;
       text-transform: uppercase;
-      color: var(--muted-green);
+      color: var(--muted-purple);
     }
 
-    /* Ornamental Divider */
     .ornament-divider {
       width: 100%;
       display: flex;
@@ -264,69 +251,62 @@
       height: 1px;
     }
 
-    .ornament-divider::before {
-      background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.45));
-    }
-
-    .ornament-divider::after {
-      background: linear-gradient(90deg, rgba(16, 185, 129, 0.45), transparent);
-    }
+    .ornament-divider::before { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6)); }
+    .ornament-divider::after { background: linear-gradient(90deg, rgba(255, 255, 255, 0.6), transparent); }
 
     .ornament-pill {
-      padding: 3px 11px;
+      padding: 3px 12px;
       margin: 0 10px;
       border-radius: 999px;
-      border: 1px solid rgba(224, 169, 109, 0.45);
-      background: rgba(6, 20, 12, 0.78);
-      color: var(--gold-accent);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      background: rgba(24, 10, 52, 0.88);
+      color: #ffffff;
       font-size: 11px;
       line-height: 1;
-      box-shadow: 0 0 12px rgba(16, 185, 129, 0.25);
+      box-shadow: 0 0 15px rgba(168, 85, 247, 0.45);
     }
 
-    /* Glassmorphic Login Frame */
     .login-frame {
       position: relative;
       width: 100%;
       padding: 28px 24px 22px;
-      border-radius: 20px;
+      border-radius: 22px;
       background: linear-gradient(
-        180deg,
-        rgba(16, 185, 129, 0.12) 0%,
-        rgba(8, 28, 18, 0.52) 40%,
-        rgba(4, 14, 9, 0.74) 100%
+        175deg,
+        rgba(255, 255, 255, 0.15) 0%,
+        rgba(28, 12, 62, 0.74) 36%,
+        rgba(10, 4, 24, 0.92) 100%
       );
       border: 1px solid var(--glass-border);
       backdrop-filter: var(--glass-blur);
       -webkit-backdrop-filter: var(--glass-blur);
-      box-shadow: var(--glass-shadow), var(--green-glow);
+      box-shadow: var(--glass-shadow), var(--purple-glow), inset 0 1px 0 rgba(255, 255, 255, 0.35);
       transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
-    /* Corner Brackets */
     .login-frame::before,
     .login-frame::after {
       content: '';
       position: absolute;
-      width: 15px;
-      height: 15px;
+      width: 16px;
+      height: 16px;
       pointer-events: none;
     }
 
     .login-frame::before {
       top: -1px;
       left: -1px;
-      border-top: 2px solid var(--gold-accent);
-      border-left: 2px solid var(--gold-accent);
-      border-top-left-radius: 20px;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-top-left-radius: 22px;
     }
 
     .login-frame::after {
       bottom: -1px;
       right: -1px;
-      border-bottom: 2px solid var(--gold-accent);
-      border-right: 2px solid var(--gold-accent);
-      border-bottom-right-radius: 20px;
+      border-bottom: 2px solid var(--purple-bright);
+      border-right: 2px solid var(--purple-bright);
+      border-bottom-right-radius: 22px;
     }
 
     .form-header {
@@ -340,7 +320,7 @@
     .form-header svg {
       width: 16px;
       height: 16px;
-      stroke: var(--gold-accent);
+      stroke: #ffffff;
       fill: none;
       stroke-width: 1.8;
     }
@@ -350,45 +330,43 @@
       font-weight: 800;
       letter-spacing: 3px;
       text-transform: uppercase;
-      color: var(--pale-warm);
+      color: #ffffff;
     }
 
-    /* Input Box */
     .input-box {
       position: relative;
       display: flex;
       align-items: center;
       height: 50px;
       border-radius: 12px;
-      background: rgba(4, 14, 9, 0.72);
-      border: 1px solid rgba(16, 185, 129, 0.25);
-      box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.55);
+      background: rgba(11, 5, 25, 0.82);
+      border: 1px solid rgba(216, 180, 254, 0.35);
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6);
       padding: 0 14px;
       gap: 10px;
       transition: all 0.25s ease;
     }
 
     .input-box:focus-within {
-      border-color: var(--green-core);
-      background: rgba(2, 10, 6, 0.88);
+      border-color: #ffffff;
+      background: rgba(16, 7, 36, 0.95);
       box-shadow:
         inset 0 2px 5px rgba(0, 0, 0, 0.6),
-        0 0 15px rgba(16, 185, 129, 0.35);
+        0 0 18px rgba(168, 85, 247, 0.5),
+        0 0 8px rgba(255, 255, 255, 0.25);
     }
 
     .input-icon {
       width: 17px;
       height: 17px;
-      stroke: var(--muted-green);
+      stroke: var(--muted-purple);
       fill: none;
       stroke-width: 1.9;
       flex-shrink: 0;
       transition: stroke 0.25s ease;
     }
 
-    .input-box:focus-within .input-icon {
-      stroke: var(--green-bright);
-    }
+    .input-box:focus-within .input-icon { stroke: #ffffff; }
 
     #key-input {
       flex: 1;
@@ -404,7 +382,7 @@
     }
 
     #key-input::placeholder {
-      color: rgba(236, 253, 245, 0.32);
+      color: rgba(245, 243, 255, 0.42);
       font-size: 11px;
       letter-spacing: 1.6px;
       font-weight: 600;
@@ -413,7 +391,7 @@
     .toggle-vis-btn {
       background: transparent;
       border: none;
-      color: var(--muted-green);
+      color: var(--muted-purple);
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -423,9 +401,7 @@
       outline: none;
     }
 
-    .toggle-vis-btn:hover {
-      color: var(--green-bright);
-    }
+    .toggle-vis-btn:hover { color: #ffffff; }
 
     .toggle-vis-btn svg {
       width: 17px;
@@ -435,22 +411,21 @@
       stroke-width: 1.9;
     }
 
-    /* Verify Button */
     .btn-verify-key {
       margin-top: 16px;
       width: 100%;
       height: 50px;
       border-radius: 12px;
-      border: 1px solid var(--green-bright);
-      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-core) 100%);
-      color: #ffffff;
+      border: 1px solid #ffffff;
+      background: linear-gradient(135deg, #ffffff 0%, #f3e8ff 24%, #9333ea 74%, #5b21b6 100%);
+      color: #140529;
       font-family: 'Cinzel', serif;
       font-size: 14px;
       font-weight: 900;
       letter-spacing: 2px;
       text-transform: uppercase;
       cursor: pointer;
-      box-shadow: 0 8px 25px rgba(4, 120, 87, 0.45);
+      box-shadow: 0 10px 28px rgba(139, 92, 246, 0.52), 0 0 16px rgba(255, 255, 255, 0.25);
       transition: all 0.22s ease;
       display: flex;
       align-items: center;
@@ -459,29 +434,25 @@
     }
 
     .btn-verify-key:hover:not(:disabled) {
-      filter: brightness(1.08);
-      box-shadow: 0 10px 30px rgba(16, 185, 129, 0.55);
+      filter: brightness(1.06);
+      box-shadow: 0 12px 34px rgba(168, 85, 247, 0.68), 0 0 22px rgba(255, 255, 255, 0.38);
       transform: translateY(-1px);
     }
 
     .btn-verify-key:active:not(:disabled) {
       transform: scale(0.97);
-      box-shadow: 0 0 24px rgba(52, 211, 153, 0.7);
+      box-shadow: 0 0 26px rgba(255, 255, 255, 0.65);
     }
 
-    .btn-verify-key:disabled {
-      opacity: 0.78;
-      cursor: not-allowed;
-    }
+    .btn-verify-key:disabled { opacity: 0.78; cursor: not-allowed; }
 
-    /* Status Pill */
     .status-pill {
       margin-top: 16px;
       width: 100%;
       padding: 9px 14px;
       border-radius: 999px;
-      background: rgba(4, 14, 9, 0.72);
-      border: 1px solid rgba(16, 185, 129, 0.25);
+      background: rgba(14, 6, 32, 0.82);
+      border: 1px solid rgba(216, 180, 254, 0.32);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -490,7 +461,7 @@
       font-weight: 700;
       letter-spacing: 1.8px;
       text-transform: uppercase;
-      color: var(--muted-green);
+      color: var(--muted-purple);
       transition: all 0.25s ease;
     }
 
@@ -498,31 +469,31 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: var(--green-bright);
-      box-shadow: 0 0 8px var(--green-bright);
+      background: #ffffff;
+      box-shadow: 0 0 10px var(--purple-bright);
       animation: pulseDot 2s infinite ease-in-out;
     }
 
     .status-pill.error {
-      background: rgba(65, 12, 16, 0.78);
-      border-color: rgba(248, 113, 113, 0.55);
-      color: #f87171;
+      background: rgba(65, 12, 24, 0.84);
+      border-color: rgba(251, 113, 133, 0.6);
+      color: #fda4af;
     }
 
     .status-pill.error .status-dot {
-      background: #f87171;
-      box-shadow: 0 0 10px #f87171;
+      background: #fb7185;
+      box-shadow: 0 0 10px #fb7185;
     }
 
     .status-pill.success {
-      background: rgba(6, 55, 38, 0.85);
-      border-color: rgba(110, 231, 183, 0.65);
-      color: #6ee7b7;
+      background: rgba(255, 255, 255, 0.16);
+      border-color: #ffffff;
+      color: #ffffff;
     }
 
     .status-pill.success .status-dot {
-      background: #34d399;
-      box-shadow: 0 0 10px #34d399;
+      background: #ffffff;
+      box-shadow: 0 0 12px #ffffff;
     }
 
     .card-footer {
@@ -531,12 +502,12 @@
       font-size: 10px;
       font-weight: 600;
       letter-spacing: 1.2px;
-      color: rgba(123, 184, 158, 0.65);
+      color: rgba(221, 214, 254, 0.76);
     }
 
     .card-footer span {
-      color: var(--gold-accent);
-      font-weight: 700;
+      color: #ffffff;
+      font-weight: 800;
     }
 
     @keyframes pulseDot {
@@ -544,9 +515,7 @@
       50% { opacity: 1; transform: scale(1.18); }
     }
 
-    .shake-anim {
-      animation: shake 0.4s ease-in-out;
-    }
+    .shake-anim { animation: shake 0.4s ease-in-out; }
 
     @keyframes shake {
       0%, 100% { transform: translateX(0); }
@@ -563,89 +532,87 @@
 </head>
 <body>
 
-  <!-- Sequential Muted Background Video Player (A -> B -> C -> loop) -->
-  <video id="bgVideo" class="bg-video" autoplay muted playsinline preload="auto"></video>
+  <video id="bgVideoA" class="bg-video" autoplay loop muted playsinline preload="auto">
+    <source src="A.mp4" type="video/mp4" />
+  </video>
+  <video id="bgVideoB" class="bg-video hidden-video" autoplay loop muted playsinline preload="auto">
+    <source src="B.mp4" type="video/mp4" />
+  </video>
+  <video id="bgVideoC" class="bg-video hidden-video" autoplay loop muted playsinline preload="auto">
+    <source src="C.mp4" type="video/mp4" />
+  </video>
 
-  <!-- Dark Vignette Overlay -->
   <div class="video-overlay-tint"></div>
-
-  <!-- Animated Ember / Rain Canvas -->
   <canvas id="rainCanvas"></canvas>
-
-  <!-- Background Song (Controlled by Audio Toggle) -->
   <audio id="bgAudio" src="SONG.mp3" loop preload="auto"></audio>
 
-  <!-- Top-Right Controls Bar -->
-  <div class="top-controls-bar">
-    <button type="button" id="btnVideoToggle" class="ctrl-btn active" title="Toggle Background Video" aria-label="Toggle Background Video">
-      <svg viewBox="0 0 24 24">
-        <polygon points="23 7 16 12 23 17 23 7"></polygon>
-        <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
-      </svg>
-    </button>
-    <button type="button" id="btnAudioToggle" class="ctrl-btn active" title="Toggle Background Music" aria-label="Toggle Background Music">
+  <div class="top-controls-bar" aria-label="Media Controls">
+    <button id="btnAudioToggle" class="ctrl-btn active" type="button" title="Toggle Music" aria-label="Toggle Music">
       <svg id="audioIcon" viewBox="0 0 24 24">
         <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
         <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
         <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
       </svg>
     </button>
+
+    <button id="btnVideoSwitch" class="ctrl-btn" type="button" title="Switch Background Video" aria-label="Switch Background Video">
+      <svg viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+        <polygon points="10 9 15 12 10 15 10 9"></polygon>
+      </svg>
+    </button>
   </div>
 
-  <!-- Main Centered Portal -->
-  <div class="portal-shell">
-    <div class="hero-block">
-      <div class="top-subtitle">✦ 永遠の力 ✦</div>
-      <h1 class="hero-title">ZEROX PANEL PORTAL</h1>
-      <div class="hero-motto">Owner &amp; Reseller Control Center</div>
+  <main class="portal-shell">
+    <header class="hero-block">
+      <div class="top-subtitle">✦ ZYNKO VIP COMMAND ✦</div>
+      <h1 class="hero-title">ZYNKO PANEL</h1>
+      <p class="hero-motto">ROYAL VIOLET &bull; CRISP PRECISION &bull; VIP ACCESS</p>
 
       <div class="badges-row">
         <div class="ninja-tag">
           <svg viewBox="0 0 24 24">
-            <path d="M12 2L15 8l6 1-4.5 4.2L17.6 20 12 16.8 6.4 20l1.1-6.8L3 9l6-1z"></path>
+            <path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 20l2-7L2 9h7z"></path>
           </svg>
-          <span class="kanji">王</span>
-          <span class="tag-label">OWNER</span>
+          <span class="kanji">紫光</span>
+          <span class="tag-label">VIP CORE</span>
         </div>
+
         <div class="ninja-tag">
           <svg viewBox="0 0 24 24">
-            <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
           </svg>
-          <span class="kanji">鍵</span>
-          <span class="tag-label">RESELLER</span>
+          <span class="kanji">白盾</span>
+          <span class="tag-label">SHIELD</span>
         </div>
       </div>
-    </div>
+    </header>
 
     <div class="ornament-divider">
-      <span class="ornament-pill">❖</span>
+      <div class="ornament-pill">◆</div>
     </div>
 
-    <!-- Login Card -->
-    <div id="login-card" class="login-frame">
+    <section id="login-card" class="login-frame">
       <div class="form-header">
         <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
         </svg>
-        <span>SECURE LOGIN</span>
-        <svg viewBox="0 0 24 24">
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-        </svg>
+        <span>OPERATOR KEY AUTH</span>
       </div>
 
       <form id="key-form" onsubmit="verifyKey(event)">
         <div class="input-box">
           <svg class="input-icon" viewBox="0 0 24 24">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
+            <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
           </svg>
 
           <input
-            type="password"
             id="key-input"
-            required
-            placeholder="ENTER ADMIN / RESELLER KEY"
+            type="password"
+            placeholder="ENTER ZYNKO ACCESS KEY..."
             autocomplete="off"
+            required
           />
 
           <button type="button" class="toggle-vis-btn" onclick="togglePassword()" title="Toggle Key Visibility" aria-label="Toggle Key Visibility">
@@ -656,23 +623,22 @@
           </button>
         </div>
 
-        <button type="submit" id="submit-btn" class="btn-verify-key">
+        <button id="submit-btn" type="submit" class="btn-verify-key">
           <span id="btn-text">VERIFY KEY ➔</span>
         </button>
-
-        <div id="loginStatusPill" class="status-pill">
-          <span class="status-dot"></span>
-          <span id="statusText">SYSTEM STATUS: READY</span>
-        </div>
       </form>
 
-      <div class="card-footer">
-        Protected by <span>ZEROX PANEL Security Engine</span>
+      <div id="loginStatusPill" class="status-pill">
+        <span class="status-dot"></span>
+        <span id="statusText">SYSTEM STATUS: READY FOR AUTH</span>
       </div>
-    </div>
-  </div>
 
-  <!-- Background Video Playlist (A -> B -> C -> A), Audio (SONG.mp3), Toggles & Rain Canvas -->
+      <div class="card-footer">
+        ZYNKO PANEL GATEWAY &bull; <span>PURPLE &amp; WHITE EDITION</span>
+      </div>
+    </section>
+  </main>
+
   <script>
     (function initMediaAndFX() {
       const playlist = ["A.mp4", "B.mp4", "C.mp4"];
